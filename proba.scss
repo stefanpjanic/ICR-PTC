@@ -1,0 +1,331 @@
+body {
+    background-color: #e7e8e9;
+    overflow-x: hidden;
+}
+
+.navbar {
+    .navbar-brand span {
+        color: white;
+        font-weight: bold;
+        font-size: 20pt;
+    }
+
+    .navbar-nav > li > a {
+        letter-spacing: 0.2rem;
+        text-transform: uppercase;
+        background-color: black;
+    }
+
+    #contact-submit-btn:hover a {
+        color: white !important;
+        background-color: black; /* Dark gray background color */
+        border-radius: 0.3215rem !important;
+        transition: color 0.4s ease-in;
+    }
+
+    .dropdown-menu a {
+        letter-spacing: 0.15rem;
+    }
+
+    .dropdown-menu {
+        background-color: black; /* Dark gray background color */
+        li a {
+            color: white; /* White text color */
+        }
+    }
+
+    .nav-link {
+        color: white !important;
+    }
+
+    #logolink:hover {
+        color: transparent;
+        background-color: transparent;
+    }
+
+    .nav-item {
+        color: white;
+    }
+
+    #contact-submit-btn:hover {
+        background-color: black; /* Dark gray background color */
+        text-decoration: none !important;
+        color: white;
+    }
+
+    .nav-link {
+        color: black; /* Black text color */
+    }
+
+    .nav-link:hover {
+        color: black !important;
+        background-color: white; /* Dark gray background color */
+        border-radius: 0.3215rem !important;
+        transition: color 0.4s ease-in;
+    }
+}
+
+.dugme {
+    color: black;
+    &:hover {
+        background-color: #666; /* Dark gray background color */
+        color: white !important;
+        font-weight: lighter;
+    }
+}
+
+section {
+    margin-top: 2rem;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    &:hover {
+        color: black;
+        background-color: white;
+    }
+}
+
+.list-unstyled li {
+    padding: 1.5rem;
+    a {
+        color: black;
+        text-decoration: none;
+        &:hover {
+            color: black;
+            background-color: white;
+        }
+    }
+}
+
+.btn-outline-secondary {
+    background-color: black; 
+    color: black;
+    &:hover {
+        background-color: #999; 
+        color: black;
+        text-transform: uppercase;
+    }
+}
+
+.container-fluid {
+    background-color: black !important; 
+}
+
+#thumbnails {
+    margin: 0;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.dropdown-menu {
+    background-color: #333; 
+    li a {
+        color: #fff; 
+    }
+}
+
+.carousel-slide:hover {
+    background-color: transparent;
+}
+
+a:hover {
+    color: black !important;
+    background-color: white; 
+    border-radius: 0.3215rem !important;
+    transition: color 0.4s ease-in;
+}
+
+.dropdown-menu {
+    display: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.nav-item.dropdown:hover .dropdown-menu {
+    display: block;
+    opacity: 1;
+}
+
+button:hover {
+    color: white !important;
+    background-color: black; 
+    border-radius: 0.3215rem !important;
+    transition: color 0.4s ease-in;
+}
+
+#lightbox a:hover {
+    background-color: transparent !important;
+}
+
+.card {
+    border: 3px solid black;
+    transition: box-shadow 0.3s, background-color 0.3s;
+    padding: 3%;
+    margin: auto;
+    height: 100%;
+    width: 100%;
+    &:hover {
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.3) !important;
+        background-color: #c0c0c0; 
+    }
+}
+
+.alert-link:hover {
+    color: white !important;
+    background-color: black; 
+    border-radius: 0.3215rem !important;
+    transition: color 0.1s ease-in;
+}
+
+.card .card-title {
+    font-weight: 700;
+    font-size: larger;
+}
+
+.btn {
+    background-color: #fff; 
+    color: black; /
+    &:hover {
+        color: white !important;
+        background-color: black; 
+        border-radius: 0.3215rem !important;
+        transition: color 0.1s ease-in;
+    }
+}
+
+#sekcija {
+    margin: 0px;
+    padding: 0px;
+}
+
+#porfoliocontainer {
+    margin: 0px;
+    padding: 10px;
+}
+
+footer {
+    background-color: black;
+    a {
+        font-weight: bold;
+        text-decoration: none;
+        text-transform: uppercase;
+        letter-spacing: 0.2em;
+        padding: 0.2rem;
+        transition: color 0.4s ease-in;
+        color: white;
+        &:hover {
+            color: white !important;
+            background-color: black; 
+            border-radius: 0.3215rem !important;
+            transition: color 0.4s ease-in;
+        }
+    }
+    ul.list-inline a:hover {
+        color: black !important;
+        background-color: white; /* Dark gray background color */
+        border-radius: 0.3215rem !important;
+        transition: color 0.4s ease-in;
+    }
+    p {
+        font-weight: bold;
+        letter-spacing: 0.2em;
+        padding: 0.2rem;
+        color: white;
+        letter-spacing: 0.2rem;
+        text-transform: uppercase;
+    }
+}
+
+.carousel-item img {
+    height: 300pt;
+    padding: 0%;
+    margin: 0%;
+}
+
+#anketadugme:hover {
+    color: black !important;
+    background-color: white !important; /* Dark gray background color */
+    border-radius: 0.3215rem !important;
+    transition: color 0.4s ease-in;
+    font-weight: bold;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: transparent !important;
+    border: 1px solid lightblue;
+    padding: 0%;
+    margin: 0%;
+    color: none;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+    background-color: transparent !important;
+    border: none;
+    color: none !important;
+}
+
+input.form-control {
+    background-color: #fff;
+    border: 3px solid black;
+}
+
+.Prodavnice .card {
+    text-align: center;
+    padding: 0% !important;
+    img {
+        height: 165pt !important;
+        padding: 0% !important;
+    }
+    button {
+        height: 100pt;
+        width: 150pt;
+        color: white;
+        background-color: black;
+        border: 3px solid black;
+        &:hover {
+            color: black !important;
+            background-color: white;
+            border: 3px solid black;
+        }
+    }
+}
+#anketa {
+    &.container.text-center.mx-auto.mt-5 {
+      background-color: lightgray;
+      color: black;
+      font-weight: bold;
+  
+      form#surveyform {
+        .form-group {
+          label {
+            display: block;
+            font-weight: bold;
+          }
+          select.form-control {
+            width: 100%;
+            margin-bottom: 1rem;
+          }
+        }
+  
+        button#submit-button.btn.btn-primary.mt-3 {
+          width: 100%;
+        }
+      }
+  
+      div#results {
+        border: 1px solid black;
+        font-weight: bold;
+      }
+  
+      .progress.mt-4 {
+        .progress-bar-striped.progress-bar-animated.bg-danger {
+          width: 0%;
+        }
+      }
+    }
+  }
+  

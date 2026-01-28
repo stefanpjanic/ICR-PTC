@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1 ">
+    <meta name="description" content="poklon kartica strana Pjanic Trzni Centar">
+    <meta name="keywords" content="Trzni centar,shoping centar,shoping centre,mall,Pjanic,Pjanic Trzni Centar,poklon kartica">
+    <meta name="author" content="Pjanic Trzni Center,Pjanic,ptc ">
+    <title>PTC - Poklon kartica</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="proba.css">
+    <script src="js/all.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script>
+
+    function provera() {
+        var ime = document.forma.Ime.value;
+        var prezime = document.forma.Prezime.value;
+        var mail = document.forma.email.value;
+        var pin = document.forma.pin.value;
+        var kartica = document.forma.kartica.value;
+        var prodavnica = document.forma.Prodavnica.value;
+        var iznos = document.forma.iznos.value;
+        var pol=document.forma.gender.value
+        var country = document.forma.country.value;
+        var agreeTOS = document.forma.agreeTOS.value;
+
+        if (ime === null || ime === "") {
+            alert("Morate uneti ime");
+            return false;
+        } else if (prezime === null || prezime === "") {
+            alert("Morate uneti prezime");
+            return false;
+        } else if (mail === null || mail === "") {
+            alert("Morate uneti mail");
+            return false;
+        } 
+        else if (!isValidEmail(mail)) {
+            alert("Unesite ispravan email format");
+            return false;}
+        else if (kartica === null || kartica === "") {
+            alert("Morate uneti broj kartice");
+            return false;
+        } else if (pin === null || pin === "" || pin.length !== 4) {
+            alert("Morate uneti 4 cifre za pin");
+            return false;
+        } 
+        else if (prodavnica === null || prodavnica === "") {
+            alert("Morate izabrati prodavnicu");
+            return false;
+        } else if (iznos === null || iznos === "") {
+            alert("Morate izabrati iznos");
+            return false;
+        } 
+        else if (pol === null || pol === "") {
+            alert("Morate izabrati pol");
+            return false;
+        }
+        else if (country === null || country === "") {
+            alert("Morate izabrati državu");
+            return false;
+        }
+        var agreeTOS = document.getElementById('agreeTOS').checked;
+if (!agreeTOS) {
+    alert("Morate prihvatiti uslove korišćenja");
+    return false;
+}
+        alert("Uspeh");
+        return true;
+    }
+
+        function isValidEmail(email) {
+            var emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return emailPattern.test(email);
+        }
+    </script>
+  </head>
+  <body style="overflow-x: hidden;">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary mb-4 p-0"   >
+      <div class="container-fluid" style="border: 3px solid black; ">
+        <a class="navbar-brand" href="index.html" id="logolink"><span style="color: white;">PJANIĆ TRŽNI CENTAR</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" >
+          <span class="navbar-toggler-icon" style="background-color: white;"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent" >
+          <ul class="navbar-nav me-auto mb-0 mt-0 mb-lg-0 p-0 mx-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html"><b>Početna</b></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="ptco_nama.html"><b>O nama</b></a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle"  role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                 <b>Prodavnice</b> 
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="sveprodavnice.html">Sve</a></li>
+                <hr style="color: white !important;">
+                <li><a class="dropdown-item" href="rolex.html">Rolex</a></li>
+                <li><a class="dropdown-item" href="LV.html">Louis Vuitton</a></li>
+                <li><a class="dropdown-item" href="adidas.html">Adidas</a></li>
+                <li><a class="dropdown-item" href="nike.html">Nike</a></li>
+                <li><a class="dropdown-item" href="dior.html">Dior</a></li>
+                <li><a class="dropdown-item" href="lilly.html">Lilly</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="ptckontakt.html"><b>Kontakt</b></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="ptcgalerija.html" ><b>GALERIJA</b></a>
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link" href="anketa.html"><b>ANKETA</b></a>
+            </li>
+          </ul>
+          <ul class="navbar nav me-5" >
+            <li class="nav-item"> 
+              <a class="nav-link" href="https://www.facebook.com/viserbgd/" target="_blank"><i class="fa-brands fa-facebook fa-xl" ></i></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="https://twitter.com/i/flow/login?redirect_after_login=%2Fviserbgd" target="_blank"><i class="fa-brands fa-x-twitter fa-xl"></i></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="https://www.instagram.com/viserbgd/?hl=en" target="_blank"><i class="fa-brands fa-instagram fa-xl"></i></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div class="row mx-auto">
+      <div class="col-md-12 col-sm-12" >
+      <h1 style="text-align: center; font-size: 40pt;margin: 3pt;"><b> PRIJAVA</b></h1>
+    </div>
+    </div>
+<div class="container">
+    <div class="row" style="justify-content: center;">
+        <div class="col-6">
+            <form action="ptcizlazna-stranica.html" method="post" name="forma">
+                <div class="mb-3" style="text-align: center;">
+                  <label for="name" class="form-label" style="justify-content: center!important;"><i class="fas fa-user" ></i> <b >Ime</b> </label>
+                  <input type="name" title="unesite vaše ime" class="form-control" id="Ime" aria-describedby="nameHelp" placeholder="Unesite Vaše ime " required>
+                </div>
+                
+                <div class="mb-3" style="text-align: center;">
+                  <label for="name" class="form-label" style="justify-content: center!important;"><i class="fas fa-user" ></i> <b>Prezime</b> </label>
+                  <input type="name"  title="unesite vaše prezime" class="form-control" id="Prezime" aria-describedby="nameHelp" placeholder="Unesite Vaše prezime" required>
+                </div>
+                
+                <div class="mb-3"style="text-align: center;">
+                  <label for="e-mail" class="form-label" style="justify-content: center!important;"><i class="fas fa-envelope"></i><b> Email adresa</b></label>
+                  <input type="email" title="unesite vaše email" class="form-control" id="email" aria-describedby="emailHelp" required placeholder="Unesite Vašu e-mail adresu">
+                </div>
+
+                <div class="mb-3" style="text-align: center;">
+                  <label for="kartica" class="form-label" style="justify-content: center!important;">
+                      <i class="fas fa-credit-card"></i><b>Kartica</b>
+                  </label>
+                  <input type="text" title="Unesite broj vaše kartice" class="form-control" id="kartica" name="kartica" title="Unesite broj vaše kartice"  placeholder="Unesite broj vaše kartice" required oninput="this.value = this.value.replace(/[^0-9]/g, '');">
+              </div>
+              <div class="mb-3" style="text-align: center;">
+                <label for="pin" class="form-label" style="justify-content: center!important;"><i class="fas fa-credit-card"></i><b>Pin</b></label>
+                <input type="password" title="unesite vaš pin" class="form-control" id="pin" name="pin" title="unesite vaš pin" placeholder="unesite vaš pin" pattern="[0-9]{4}" required oninput="this.value = this.value.replace(/[^0-9]/g, '');" maxlength="4">
+            </div>            
+                  <div class="mb-3" style="text-align: center;">
+                    <label for="country" class="form-label"><i class="fas fa-shopping-bag"></i><b> Prodavnica</b></label>
+                    <select id="Prodavnica" name="Prodavnica" class="form-control" title="izaberite prodavnicu" required>
+                      <option value="" disabled selected hidden>Izaberite prodavnicu</option>
+                      <option value="Dior">Dior</option>
+                      <option value="Nike">Nike</option>
+                      <option value="Lilly">Lilly</option>
+                      <option value="Adidas">Adidas</option>
+                      <option value="Louis Vuitton">Louis Vuitton</option>
+                      <option value="Rolex">Rolex</option>
+                    </select>
+                  </div>
+                  <div class="mb-3" style="text-align: center;">
+                    <label for="country" class="form-label"><i class="fas fa-money-bill-wave"></i><b> Iznos</b></label>
+                    <select id="iznos" name="iznos" class="form-control" title="Izaberite iznos" required>
+                        <option value="" disabled selected hidden>Izaberite iznos</option>
+                        <option value="1000">1000 rsd</option>
+                        <option value="2500">2500 rsd</option>
+                        <option value="5000">5000 rsd</option>
+                        <option value="7500">7500 rsd</option>
+                        <option value="10000">10000 rsd</option>
+                    </select>
+                </div>
+                <div class="mb-3" style="text-align: center;">
+                  <label for="gender" class="form-label" title="izaberite pol"><i class="fas fa-venus-mars"></i><b> Pol</b></label>
+                  <div>
+                    <input type="radio" id="male" name="gender" value="male" required>
+                    <label for="male">Muški</label>
+                  </div>
+                  <div>
+                    <input type="radio" id="female" name="gender" value="female" required>
+                    <label for="female">Ženski</label>
+                  </div>
+                </div>
+                <div class="mb-3" style="text-align: center;">
+                  <label for="country" class="form-label"><i class="fas fa-globe"></i><b> Zemlja</b></label>
+                  <select id="country" name="country" class="form-control" title="izaberite zemlju" required>
+                    <option value="" disabled selected hidden>Izaberite državu</option>
+                    <option value="serbia">Srbija</option>
+                    <option value="croatia">Hrvatska</option>
+                    <option value="bosnia">Bosna i Hercegovina</option>
+                    <option value="montenegro">Crna Gora</option>
+                    <option value="macedonia">Severna Makedonija</option>
+                  </select>
+                </div>
+                <div class="mb-3" style="text-align: center;">
+                  <input type="checkbox" id="agreeTOS" name="agreeTOS" required>
+                  <label for="agreeTOS">Slažem se sa uslovima korišćenja</label>
+                </div>
+                <div class="d-grid gap-2">
+                  <button onclick="provera()" id="contact-submit-btn" type="submit" class="btn btn-outline-dark "><i class="fas fa-paper-plane" ></i><a id="posalji">Pošalji</a></button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+<footer style="margin-top: 8%;">
+  <div class="row text-center container-fluid mx-auto">
+    <div class="col-md-12">
+      <ul class="list-inline pt-2">
+        <li class="list-inline-item">
+          <a href="ptco_nama.html">O nama</a>
+        </li> 
+        <li class="list-inline-item">
+          <a href="anketa.html">ANKETA</a>
+        </li>
+        <li class="list-inline-item">
+          <a href="ptckontakt.html">kontakt</a>
+        </li>
+      </ul>
+      <p>PT<i class="fa-solid fa-copyright"></i> &nbsp; Vojvode Stepe 283, Vozdovac, <a href="mailto:office@voio.rs">PtC@gmail.com</a>  <a href="tel:+381112471-099">011/2471-099</a></p>
+    </div>
+  </div>
+</footer>
+  </body>
+</html>
